@@ -14,20 +14,6 @@ That gives exactly:
 
 ---
 
-## Why this project is interesting
-
-- **Deterministic universe**: every valid bracket has a reversible ID.
-- **No bracket table required**: bracket structure is computed from the ID.
-- **BigInt-safe**: IDs are handled as `BigInt` in frontend and backend.
-- **Static-host compatible**: works on GitHub Pages with local deterministic fallback for API-like reads.
-- **Elo-driven win percentages**: game probabilities use Elo expected score math:
-  \[
-  P(A \text{ beats } B)=\frac{1}{1+10^{(R_B-R_A)/400}}
-  \]
-  (formula reference: [Elo rating system](https://en.wikipedia.org/wiki/Elo_rating_system)).
-
----
-
 ## Repository layout
 
 ```text
